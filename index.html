@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Birthday Surprise ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- START POPUP -->
+<div class="popup" id="popup">
+  <h1 id="typing"></h1>
+  <button onclick="startCelebration()">Start Celebrating 🎉</button>
+</div>
+
+
+<!-- BLACK CANDLE SCREEN -->
+<div class="black" id="black">
+  <h2>Blow the candles?</h2>
+  <button onclick="yesCandles()">YES</button>
+  <button onclick="noCandles()">NO</button>
+  <div class="candles" id="candles"></div>
+</div>
+
+<!-- MUSIC -->
+<audio id="music" preload="auto">
+  <source src="ringtone.mp3" type="audio/mpeg">
+</audio>
+
+<!-- MEMORIES -->
+<div id="main">
+  <h2>Our Memories ❤️</h2>
+
+ <div class="gallery">
+  <div class="card" onclick="showQuote(this,'Best friends forever ❤️')">
+    <img src="img1.jpg">
+  </div>
+  <div class="card" onclick="showQuote(this,'Crazy moments 😂')">
+    <img src="img2.jpg">
+  </div>
+  <div class="card" onclick="showQuote(this,'Partners in crime 😎')">
+    <img src="img3.jpg">
+  </div>
+  <div class="card" onclick="showQuote(this,'My safe place 💕')">
+    <img src="img4.jpg">
+  </div>
+  <div class="card" onclick="showQuote(this,'Laughing together always 😂')">
+    <img src="img5.jpg">
+  </div>
+  <div class="card" onclick="showQuote(this,'Friends like you are blessings ❤️')">
+    <img src="img6.jpg">
+  </div>
+</div>
+
+
+  <div class="envelope" onclick="askLetter()">💌 open me </div>
+
+  <div class="letter-box" id="letterBox">
+    <h2>Happy Birthday My Best Friend 💖</h2>
+    <p>
+      Happy Birthday to the most special person in my life. Today is not just your birthday, it is the day the world received a beautiful soul who changed my life forever. From the first day we met, I never imagined that you would become such an important part of my heart. But slowly, with every laugh, every silly moment, every late-night talk, you became my safe place, my comfort, my happiness. You are not just my best friend. You are my family, my support system, my strength. Whenever I feel low, you are there. Whenever I feel happy, you are the first person I want to share it with. Life feels easier when you are around. Even normal days become special because of you. Thank you for understanding me without explanations, for listening to my nonsense stories, for holding my hand when things get tough, and for never leaving my side. Your presence alone makes everything better. I feel lucky every single day to have someone like you. I pray that this year brings you endless happiness, success, love, and peace. May all your dreams come true. May you always smile the way you make others smile. I want you to stay the same kind, caring, and beautiful person forever. No matter where life takes us, no matter how busy we get, I promise I will always be there for you. Through every up and down, every joy and tear, I am yours — always. Because some bonds are not made by blood, they are made by heart. And ours is one of those rare, magical bonds. Happy Birthday once again. Thank you for existing. Thank you for being YOU. I love you more than words can ever explain. Forever and always. 💕
+    </p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
